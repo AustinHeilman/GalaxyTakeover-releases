@@ -1,6 +1,194 @@
 GalaxyTakeover - Change Notes
 ==============================
 
+[Nov 28 2026]
+
+Long Range Scanners
+-------------------
+- Foreign ships, bases and satellites in scanner range show their health,
+  supplies, experience and components on the Details tab. Ships in a
+  foreign fleet have a "Scan details" section. Cargo and orders stay
+  hidden.
+- Any design that comes within scanner range is added to your foreign
+  designs, including ships that only pass through during a turn.
+- Scanned enemy colonies can be viewed again. Scan results were lost
+  when the next turn loaded.
+- Scanners and jammers in a fleet work from where the fleet is.
+
+Research and Intelligence
+-------------------------
+- All of a turn's research and intelligence points can be spent. Anything
+  over 100,000 used to be thrown away. Unspent points still don't carry
+  over.
+
+Intelligence
+------------
+- Hovering over an operation's name shows its description.
+- Harmari run intelligence operations. They spy on everyone from the
+  start; treaty partners get espionage only, plus occasional sabotage
+  when the Harmari's mood toward them is murderous. Other races start
+  later and leave partners alone.
+- The AI no longer leaves intelligence points unspent, and avoids
+  operations it can't finish in reasonable time.
+
+Cargo Badges
+------------
+- Ships and space bases carrying satellites or weapon platforms show a
+  badge.
+- The colony satellite badge counts every satellite in a stack.
+
+Planetary Shields
+-----------------
+- Shields now protect weapon platforms. Attacks on a platform drain the
+  shield first and only the overflow damages the platform. Platforms
+  still fire out through it. Ships, fighters and satellites aren't
+  covered.
+- Shield damage now lasts between battles; each battle used to start with
+  full shields. Shields don't regenerate, so a worn generator stays worn
+  until it is replaced. The colony badge shows the points left.
+- The colony shield badge counts every generator, not just the first.
+- Mods can add recovery with the planetaryShieldRegen facility
+  capability (shield points per turn).
+
+Modding
+-------
+- Scripts can define whole AI ministers by implementing IMinister.
+- The intelligence minister, center construction and research moved into
+  basegame-intelligence, so disabling the package removes them. The
+  intelligence screens are hidden when no projects are loaded.
+- Fixed numbers in custom properties being misread after loading a save.
+- The Modding IDE's built-in tech tree is gone; use the Research plugin,
+  which now refreshes when mod data is reloaded.
+
+[Nov 27 2026]
+
+Diplomacy
+---------
+- Empires no longer act on others they haven't met. Coalitions only take
+  members who have met the target and no longer share comm channels, and
+  the AI ignores unmet empires when picking targets.
+- Fixed a crash when treaties shared comm channels, which skipped the
+  rest of that turn's treaty effects.
+- The galaxy map shows treaty partners' sensor coverage, as the system
+  view does.
+
+Planetary Shields
+-----------------
+- Much stronger: 5,000 points (was 1,000), and 15,000 for the Massive
+  generator (was 5,000).
+
+Messages
+--------
+- Deploy and retrieve messages name the solar system, have a working
+  Goto button, and show the unit and the designs deployed.
+
+Performance
+-----------
+- Fixed a memory leak that kept old copies of the galaxy in memory after
+  every turn.
+
+[Nov 25 2026]
+
+Construction
+------------
+- The construction spending estimate is more accurate, including space
+  yards, build tempo, rollover and repeat items.
+- Repeat builds are charged again, and the emergency surcharge no longer
+  counts as progress.
+- A Space Yard keeps a finished item queued until there is room for it.
+- Stockpiles are no longer cut to the default capacity on the first turn
+  after loading a game.
+- Repeat and Emergency Build settings for a whole queue are saved.
+
+Research and Weapons
+--------------------
+- Computers research is cheaper (37,500 per level, was 50,000).
+- Weapon Platforms level 4 unlocks a 1000 kT Massive Weapon Platform and
+  its mount.
+- Null-Space Projectors can only target ships, space bases and colonies.
+- Null-Space Projectors and Anti-Matter Torpedoes are drawn as bolts.
+
+[Nov 23 2026]
+
+Movement
+--------
+- Ships route around a blocked warp point through other systems.
+
+Interface
+---------
+- Foreign Designs are grouped by empire, then category, in sections you
+  can collapse.
+- The Colonization Blocked message has a Goto button.
+- Mine messages say whose ships hit whose mines.
+
+Research
+--------
+- Multiplex Tracking numbers match their research level.
+- Mines research stops at level 3.
+
+General
+-------
+- This prerelease now expires on Nov 22 2027.
+
+[Nov 22 2026]
+
+Multiplayer
+-----------
+- A hot seat game can be set up with a single human player.
+
+[Nov 12 2026]
+
+Diplomacy
+---------
+- AI races add a line in their own voice when they accept, reject or
+  cancel a treaty or declare war.
+- A treaty proposal is listed once, on the turn you can answer it.
+
+Dev Tools
+---------
+- Copy ships, fleets, colonies, planets, asteroids, stars and storms,
+  and paste them on an empty square.
+- Take Ownership claims another empire's ship, fleet or colony.
+
+Modding
+-------
+- ctx.Units, Fleets, Cargo, Colonies and Celestials can copy what they
+  manage.
+
+[Nov 11 2026]
+
+Neutral Factions
+----------------
+- Fixed a game with a Buhday player being able to get a second Buhday
+  empire as a neutral faction. Saves containing the old neutral Buhday
+  are not converted.
+- Factions are marked neutral with "neutral": true in empire.json.
+
+[Nov 10 2026]
+
+Combat
+------
+- A plague bomb that hits weapon platforms now infects the colony unless
+  planetary shields are up, and the combat report shows it.
+- A ship is decloaked when its cloaking device is destroyed. Destroyed
+  components no longer give their commands.
+
+Mines
+-----
+- The mine badge counts every mine in a stack, and ships and space bases
+  carrying mines show it too.
+- Deploy and Retrieve on the ship command bar let you choose what and how
+  many, and happen when the turn resolves.
+
+Interface
+---------
+- Fixed badge icons in the message log.
+
+Game Metrics
+------------
+- Kills are credited to the empire that landed them, eliminations are
+  recorded once, and plague attacks count as bombardment.
+
 [Nov 9 2026]
 
 Weapons
