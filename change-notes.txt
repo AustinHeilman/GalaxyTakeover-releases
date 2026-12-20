@@ -1,6 +1,216 @@
 GalaxyTakeover - Change Notes
 ==============================
 
+[Dec 19 2026]
+
+AI Weapons
+----------
+- AI races no longer all drift to Phased-Polaron Beams. Each has its own
+  weapons, research order and ship templates. For example:
+    Padario    depleted uranium cannons and railguns, later mesons and
+               torpedoes
+    Buhday     railguns, kinetics and meson blasters
+    Kol'lekt   railguns and cannons, working toward Gravity Maul
+    Takirot    cannons first, Gravity Maul as the big claw
+    Jeskari    shield depleters and disrupters, Anti-Proton and high energy
+               beams, no Polaron (it wrecks ships they could capture)
+    Kohlareen  Anti-Proton beams with shield depleters and disrupters
+    Sijhai     Anti-Proton and Polaron, later Null-Space Projectors
+- Some races mix weapon types on one ship, dropping types that have been
+  outclassed. Shield tools and Null-Space stay in the mix.
+- The AI only raises Physics past level 1 when its weapons need it.
+
+AI Ship Design
+--------------
+- Armed ships of frigate size and up, and bases, carry shields once they are
+  researched. Armor-minded races carry fewer and more armor.
+- Padario and Takirot favor armor. Their settings had been giving them
+  mostly shields.
+- Warships add Combat Sensors and ECM, and larger ones Multiplex Tracking.
+- Point defense is added after losing ships to seekers or fighters, except
+  by races built around it.
+- The AI researches these support parts when it is halfway through one of its
+  weapon lines, and their second level once a line is finished.
+
+Mines
+-----
+- New Engine, Weapon and Shield Mine Warheads, three tiers each, destroying
+  1, 2 or 3 of that component. They go through shields and armor and do no
+  other damage.
+- Each needs Warheads 2, 4 or 6, plus level 1, 3 or 5 of Engine Overloading,
+  Weapon Overloading or Shield Damaging.
+- A disabling mine stays in place if the ship has nothing left for it to
+  destroy.
+- The AI doesn't lay these mines yet.
+
+Kol'lekt
+--------
+- Kol'lekt research Ship Capture and build boarding ships when at war or
+  defending.
+
+New Game
+--------
+- Additional starting planets come with the homeworld's facilities and full
+  population. A system only gets one logistics hub; other starting planets
+  there get research instead.
+- Larger starting planet counts spread into systems up to two warp jumps from
+  home.
+- The setup screen starts with no empires. The first playable one you add is
+  yours.
+
+[Dec 15 2026]
+
+Cloaking
+--------
+- AI races whose designs call for a cloak (Harmari, Bodzeen, Aleeman)
+  research Cloaking once their Physics is nearly there.
+- The AI uses cloaking. Ships with a cloak hide while they travel; warships
+  drop it when an enemy is in their system.
+- An AI that sees an enemy cloak researches anti-cloak sensors, designs a
+  detector satellite and puts one in each of its colony systems.
+- Anti-Cloak Sensors need Scanners level 1, not 3.
+- The AI no longer plans around ships it can't see. Cloaked and hidden
+  ships were visible to its planning.
+- Cloaking costs supplies each turn: 40, 30 or 20 by cloak level, for the
+  strongest cloak on the ship only. Units with no supply capacity, such as
+  space bases without engines, don't pay.
+
+Production and Units
+--------------------
+- A batch of cargo units (fighters, satellites, mines) that only partly
+  fits places what fits. The rest waits in the queue, already paid for, at
+  0 turns, and is placed as cargo space opens up. A batch with no room at
+  all also waits at 0 turns, not 1.
+- Colonies no longer lose a cargo batch that has nowhere to go. It was
+  dropped from the queue, with its production.
+
+Plague and Medical
+------------------
+- Plague is now points, 0 to 100, with 20 points to a tier: 81-100 is
+  plague 5, 61-80 is 4, 41-60 is 3, 21-40 is 2, 1-20 is 1. A bomb or
+  intelligence operation sets a colony to the top of its tier, and only
+  if that is more than the colony already has.
+- A hospital or medical bay clears a plague of its own tier or lower in
+  one turn. Against a stronger plague it wears the points down more
+  slowly the bigger the gap, and speeds up as the plague weakens. A
+  tier 1 cure takes 27 turns to clear plague 5; a tier 4 cure takes 3.
+- Only the best cure on a colony applies. Hospitals and medical ships
+  don't stack.
+- Medical ships treat only the colony they are at. They no longer cure
+  at the start of the turn.
+- The hospital badge describes what the hospital clears.
+- The AI designs medical ships (smallest hull that fits the best bay,
+  redesigned when a stronger bay unlocks), builds them even while in a
+  budget crisis, and sends each to the nearest plagued colony that no
+  hospital will clear within 2 turns. It still quarantines by scrapping
+  logistics hubs when no cure is close.
+
+Ship Design
+-----------
+- Fighter designs may carry suicidal weapons such as cluster bombs on any
+  chassis. They were rejected every turn, so carriers never got fighters.
+
+[Dec 14 2026]
+
+AI
+--
+- The AI uses stellar manipulation: a strike group led by a star
+  destroyer, with escorts, raid and close routes, minesweeper escorts and
+  a research push when it is walled off.
+- The AI builds space base forts (gate, picket and carrier), yard ships
+  that build them, sun satellites and mines.
+- A wall-breaker force of warships with point defense escorts assaults
+  held warp points.
+- The AI remembers defeats and counts fighters at a quarter of a real
+  fleet's strength. Point defense designs respond to small-craft losses.
+- Bases count as occupation for supernova targeting.
+
+Combat
+------
+- Fighters launch from any fighter bay, whatever the ship's combat
+  strategy. Strategy only decides movement and targeting.
+- Fighter cluster bombs can only hit colonies.
+- Shield depleters in ground combat strip the front unit's shields and
+  damage nothing else. A stack with only depleters skips unshielded
+  enemies, and so do ships with shields-only weapons.
+- Troop artillery fires from range 3 to 5 (was 2 to 5).
+
+Interface
+---------
+- Colonies with no population show a badge.
+- Escape closes Fleet Management.
+- Map shortcuts work from any docked panel and only act on a real
+  selection. Clicking an empty cell deselects the ship or fleet there.
+
+[Dec 13 2026]
+
+Combat
+------
+- Fighter and troop polaron beams pierce normal shields. Troop weapons in
+  ground combat follow the same shield rules as in space, so phase
+  shields stop them.
+- Deep-space defenders and stationary units start in a circle around the
+  center, one per tile, instead of a line.
+
+Production and Units
+--------------------
+- Space yards batch fighters and other stackable units by build rate,
+  as colonies do.
+- Component mounts such as satellites count toward production cost the
+  same way in the engine as in the designer.
+- Carried units take their full hull size in cargo (fighters and mines
+  were 1 kT). Older saves update on load. Loading moves as many units as
+  fit instead of all or nothing.
+- Unit limits count only deployed units. Fighters can always be queued;
+  only deploying is blocked at the limit. A ship at the limit waits at 0
+  turns, with a message in the Construction log.
+- Captured units are drawn with their designer's ship art.
+
+AI
+--
+- AI carriers give a third of their fighter bays to cargo bays, and
+  fighter production fills that space.
+- Ships that can't move are taken out of AI fleets, which stops fleets
+  being re-formed and re-ordered every turn.
+
+[Dec 2 2026]
+
+- Colony ship hulls are more fragile once their components are destroyed.
+- The combat log reports whether a shield-piercing hit was stopped or got
+  through.
+
+[Nov 30 2026]
+
+Combat
+------
+- Null-space, shield depleters and phase shields work as described. Mods
+  can hook the new combat.damage.resolving event.
+- Satellites and fighters fight at full stack size, and their losses are
+  counted.
+- Tractor and repulser beams move targets. Point defense and target
+  limits are fixed.
+- Bombardment uses range, reload, supplies and point defense.
+- Boarding, capture, ground garrisons and battle start positions were
+  reworked.
+- Sensor and ECM bonuses no longer add up.
+
+Fleets and Orders
+-----------------
+- A ship is in at most one fleet, and only spaceships can join one.
+- Joining or leaving a fleet, or changing owner, clears a ship's orders.
+- A ship in a fleet can't colonize.
+- Combat strategy is stored on the design.
+- Resupply is an ordinary move order.
+
+Turn Execution
+--------------
+- War declarations and treaty changes take effect the following turn.
+- Deploys and retrieves happen during movement.
+- AI retrofits and scraps happen at a shipyard, like a player's.
+- Fixed threading errors, including movement after a warp.
+- Battles over the per-turn limit are fought next turn.
+- The AI no longer has a separate step to rebuild destroyed facilities.
+
 [Nov 28 2026]
 
 Long Range Scanners
